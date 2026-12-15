@@ -59,7 +59,7 @@ Preprints with DOIs on Zenodo, each with a citable page on [cloudlabworks.dev/pa
 
 [![Codabench](https://cloudlabworks.dev/media/sticker-social-codabench.svg)](https://www.codabench.org/competitions/17828/) **Codabench · NeurIPS 2026 and ClinicalNLP 2027**: Predictive AI Evaluation submitted ([report](https://doi.org/10.5281/zenodo.23720944)); MEDIQA-RADEVAL application accepted, development phase open.
 
-[![Devpost](https://cloudlabworks.dev/media/sticker-social-devpost.svg)](https://devpost.com/alex800) **Devpost · Hackathons**: OpenCV AI Competition 2026 (Guetteur) and UGREEN Hackathon 2026 submitted, results pending; Atlassian Codegeist 2026 and QNX Global Hackathon in progress.
+[![Devpost](https://cloudlabworks.dev/media/sticker-social-devpost.svg)](https://devpost.com/alex800) **Devpost · Hackathons**: OpenCV AI Competition 2026 (Guetteur), UGREEN Hackathon 2026 and QNX Global Hackathon (Deadline Witness) submitted, results pending; Atlassian Codegeist 2026 in progress.
 
 [![DrivenData](https://cloudlabworks.dev/media/sticker-social-drivendata.svg)](https://www.drivendata.org/users/cloudlabworks/) **DrivenData · Member**: LLM summarization and time-series competitions.
 
