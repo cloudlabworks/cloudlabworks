@@ -43,17 +43,27 @@ Preprints with DOIs on Zenodo, each with a citable page on [cloudlabworks.dev/pa
 
 [![AMD AI Developer Program](https://cloudlabworks.dev/media/sticker-social-amd.svg)](https://developer.amd.com/ai-developer-program/) **AMD AI Developer Program · Member**: member since October 2026.
 
+[![Google for Startups](https://cloudlabworks.dev/media/sticker-social-prog-google-startups.svg)](https://cloud.google.com/startup) **Google for Startups Cloud Program · Member**: accepted 10 November 2026.
+
+[![Alibaba Cloud AI Catalyst](https://cloudlabworks.dev/media/sticker-social-prog-alibaba-ai-catalyst.svg)](https://www.alibabacloud.com/) **Alibaba Cloud AI Catalyst · Member**: accepted 10 November 2026.
+
+[![IEEE: Member](https://cloudlabworks.dev/media/sticker-social-ieee.svg)](https://www.ieee.org/) **IEEE · Member**: free membership through CloudLab Works.
+
+[![NCBI](https://cloudlabworks.dev/media/sticker-social-ncbi.svg)](https://www.ncbi.nlm.nih.gov/) **NCBI · NLM, NIH**: My NCBI account for biomedical literature and data.
+
+[![ORISE](https://cloudlabworks.dev/media/sticker-social-orise.svg)](https://orise.orau.gov/peer-review/) **ORISE · Peer Review Learn**: peer-review training modules.
+
 [![Hugging Face](https://cloudlabworks.dev/media/sticker-social-huggingface.svg)](https://huggingface.co/cloudlabworks) **Hugging Face · cloudlabworks**: datasets and Spaces published by CloudLab Works.
 
-[![Kaggle](https://cloudlabworks.dev/media/sticker-social-kaggle-competitor.svg)](https://www.kaggle.com/alexalvord) **Kaggle · Member and Competitor**: Playground Series S6E10 (public ROC AUC 0.95844).
+[![Kaggle](https://cloudlabworks.dev/media/sticker-social-kaggle-competitor.svg)](https://www.kaggle.com/alexalvord) **Kaggle · Member and Competitor**: scored entries in Playground S6E10 and S6E11, Santa 2026, ConnectX and ARC Prize 2026 (ARC-AGI-3); Physical-Engineering's Last Exam agent harness in progress (closes 5 January 2027).
 
-[![Codabench](https://cloudlabworks.dev/media/sticker-social-codabench.svg)](https://www.codabench.org/competitions/17828/) **Codabench · NeurIPS 2026**: approved for Stanford AIMS Predictive AI Evaluation and AIMO Interpretability.
+[![Codabench](https://cloudlabworks.dev/media/sticker-social-codabench.svg)](https://www.codabench.org/competitions/17828/) **Codabench · NeurIPS 2026 and ClinicalNLP 2027**: Predictive AI Evaluation submitted ([report](https://doi.org/10.5281/zenodo.23720944)); MEDIQA-RADEVAL application accepted, development phase open.
 
-[![Devpost](https://cloudlabworks.dev/media/sticker-social-devpost.svg)](https://devpost.com/alex800) **Devpost · OpenCV AI Competition 2026**: entrant with Guetteur.
+[![Devpost](https://cloudlabworks.dev/media/sticker-social-devpost.svg)](https://devpost.com/alex800) **Devpost · Hackathons**: OpenCV AI Competition 2026 (Guetteur) and UGREEN Hackathon 2026 submitted, results pending; Atlassian Codegeist 2026 and QNX Global Hackathon in progress.
 
 [![DrivenData](https://cloudlabworks.dev/media/sticker-social-drivendata.svg)](https://www.drivendata.org/users/cloudlabworks/) **DrivenData · Member**: LLM summarization and time-series competitions.
 
-[![Zindi](https://cloudlabworks.dev/media/sticker-social-zindi.svg)](https://zindi.world/users/cloudlabworks) **Zindi · Member**: data science competition community.
+[![Zindi](https://cloudlabworks.dev/media/sticker-social-zindi.svg)](https://zindi.world/users/cloudlabworks) **Zindi · Member and Competitor**: Financial Stress Prediction entry, November 2026.
 
 [![EvalAI](https://cloudlabworks.dev/media/sticker-social-evalai.svg)](https://eval.ai/) **EvalAI · Member**: open AI evaluation challenges.
 
