@@ -1,0 +1,44 @@
+{
+  "keyword": [
+    {
+      "id": "claim-04",
+      "score": 8.05618805
+    },
+    {
+      "id": "claim-01",
+      "score": 3.94302543
+    },
+    {
+      "id": "verifier-10",
+      "score": 3.93886128
+    }
+  ],
+  "vector": [
+    {
+      "id": "claim-04",
+      "score": 0.67384549
+    },
+    {
+      "id": "claim-03",
+      "score": 0.60007157
+    },
+    {
+      "id": "s3-51",
+      "score": 0.59812062
+    }
+  ],
+  "hybrid": [
+    {
+      "id": "claim-04",
+      "score": 0.03278689
+    },
+    {
+      "id": "verifier-10",
+      "score": 0.03149802
+    },
+    {
+      "id": "claim-01",
+      "score": 0.03105441
+    }
+  ]
+}
