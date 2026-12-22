@@ -1,0 +1,25 @@
+name: Attest source snapshot
+on:
+  push:
+    branches: [release/source-2026-12-21]
+    paths: ['.github/workflows/attest-source-release.yml']
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+jobs:
+  attest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch and check pinned source ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive=cloudlabworks-98f1c2082790b91428084e8956144a89e451beff.zip
+          curl -fsSL --max-time 30 "https://codeload.github.com/cloudlabworks/cloudlabworks/zip/98f1c2082790b91428084e8956144a89e451beff" -o "$archive"
+          printf '%s  %s\n' 'aef569bea1e9914c4944519eb37f54080ee58e87cd6451d56cb24911fa0b1c45' "$archive" | sha256sum --check --strict
+      - name: Attest the checked source ZIP
+        uses: actions/attest-build-provenance@977bb373ede98d70efdf65b84cb5f73e068dcc2a # v3
+        with:
+          subject-path: cloudlabworks-98f1c2082790b91428084e8956144a89e451beff.zip
